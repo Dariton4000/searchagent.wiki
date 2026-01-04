@@ -1,4 +1,4 @@
-## 0. Prerequisites
+# 0. Prerequisites
 
 ### Install Python 3.11
 
